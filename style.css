@@ -1,0 +1,147 @@
+@import url('https://fonts.cdnfonts.com/css/pokemon-solid');
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+* {
+    margin : 0;
+    padding : 0;
+}
+
+body{
+    background-color: #EEEEEE;
+}
+
+header{
+    /* -webkit-text-stroke-width: 3px; Sets the thickness of the border
+    -webkit-text-stroke-color: #2080ff; */
+    background-color: #BF3131;
+    color: #ebc000;
+    height : fit-content;
+    text-align: center;
+    font-family : "Pokemon Solid";
+    font-size:40px;
+    margin-top: -50px;
+}
+
+#search{
+    margin: 20px;
+    text-align: center;
+}
+
+#pokemonName{
+    border:solid #EAD196 2px;
+    height: 50px;
+    width: 500px;
+    border-radius: 50px;
+    text-align: center;
+    font-family: "Silkscreen" , sans-serif;
+    font-size: 30px;
+    padding: 10px;
+    background-color : rgba(125, 10, 10,0.7);
+    box-shadow: 0 0 0.5rem #7D0A0A;;
+}
+
+#pokemonName::placeholder{
+    color: #EEEEEE;
+}
+
+#buttonDiv{
+    text-align: center;
+}
+
+#searchButton{
+    border:solid #ffd900 2px;
+    height: 50px;
+    width: 150px;
+    border-radius: 50px;;
+    text-align: center;
+    font-family: "Silkscreen" , sans-serif;
+    font-size: 20px;
+    padding: 10px;
+    color: #EEEEEE;
+    background-color: #7D0A0A;
+    box-shadow: 0 0 0.5rem #7D0A0A;;
+}
+
+
+#main{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin: 40px;
+}
+
+#dex{
+    display: none;
+    border:solid #ffd900 2px;
+    /* display: flex;
+    flex-direction: row; */
+    height: 600px;
+    width: 500px;
+    padding-top: 10px;
+    border-radius: 5%;
+    box-shadow: 0 0 0.5rem #7D0A0A;
+    background-color: #7D0A0A;
+    justify-content: center;
+}
+
+#topHalf{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#nameArea{
+    height: 50px;
+    width: 200px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-family: "Pokemon Solid";
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #ffd900;
+}
+
+#imageArea{
+    height: 200px;
+    width: 200px;
+    margin: 20px;
+}
+
+#pokemonImg{
+    height: 200px;
+    width: 200px;
+}
+
+#bottomHalf{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#stats{
+    font-family: "Silkscreen" , sans-serif;
+    text-align: center;
+    color: #ffd900;
+}
+
+#resetDiv{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#resetButton{
+    border:solid #ffd900 2px;
+    height: 50px;
+    width: 150px;
+    border-radius: 50px;;
+    text-align: center;
+    font-family: "Silkscreen" , sans-serif;
+    font-size: 20px;
+    padding: 10px;
+    color: #EEEEEE;
+    background-color: #7D0A0A;
+    box-shadow: 0 0 0.5rem #7D0A0A;;
+}

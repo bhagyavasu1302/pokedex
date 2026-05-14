@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeDex</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <header>
+        <h1>PokeDex</h1>
+    </header>
+    <div id="search">
+        <input type = "text" id="pokemonName" placeholder="Enter Pokemon">
+    </div>
+    <div id ="buttonDiv">
+        <button id = "searchButton" onclick="fetchPokemon()">Search</button>
+    </div>
+    <div id = "main">
+        <div id = "dex">
+            <div id = "topHalf">
+                <div id = "nameArea">
+                    <h1 id = "nameDisplay"></h1>
+                </div>
+                <div id = "imageArea">
+                    <img src = "" alt="Pokemon Image" id = "pokemonImg">
+                </div>
+            </div>
+            <div id = "bottomHalf">
+                <div id = "stats">
+                    <h2 id = "type">Type : Water</h2>
+                    <h2 id = "hp">HP : 100</h2>
+                    <h2 id = "attack">Attack : 100</h2>
+                    <h2 id = "defense">Defense : 100</h2>
+                    <h2 id = "specialAttack">Special Attack : 100</h2>
+                    <h2 id = "specialDefense">Special Defense : Water</h2>
+                    <h2 id = "speed">Speed : 100</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id = "resetDiv">
+        <button id = "resetButton" onClick= "window.location.reload();" >Reset</button>
+    </div>
+    <script src = "app.js"></script> 
+</body>
+</html>
